@@ -1,0 +1,188 @@
+.account-details-container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.account-info-card {
+    background: white;
+    border-radius: 12px;
+    padding: 40px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    margin-bottom: 40px;
+}
+
+.account-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #f0f0f0;
+}
+
+.account-header h2 {
+    font-size: 2rem;
+    color: #001f3f;
+}
+
+.account-info-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+.info-item {
+    flex: 1;
+    min-width: 200px;
+}
+
+.info-item h3 {
+    color: #666;
+    font-weight: normal;
+    font-size: 1rem;
+    margin-bottom: 8px;
+}
+
+.info-item p {
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: #001f3f;
+}
+
+.action-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.action-buttons button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.deposit {
+    background: #28a745;
+    color: white;
+}
+
+.deposit:hover {
+    background: #218838;
+}
+
+.withdraw {
+    background: #dc3545;
+    color: white;
+}
+
+.withdraw:hover {
+    background: #c82333;
+}
+
+.transfer {
+    background: #007bff;
+    color: white;
+}
+
+.transfer:hover {
+    background: #0056b3;
+}
+
+.download {
+    background: #6c757d;
+    color: white;
+}
+
+.download:hover {
+    background: #545b62;
+}
+
+.transactions-section {
+    background: white;
+    border-radius: 12px;
+    padding: 40px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.transactions-section h2 {
+    font-size: 1.8rem;
+    color: #001f3f;
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #f0f0f0;
+}
+
+.transactions-table {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background: #001f3f;
+    color: white;
+    padding: 18px;
+    text-align: left;
+    font-weight: 600;
+}
+
+td {
+    padding: 18px;
+    border-bottom: 1px solid #eee;
+}
+
+tr:nth-child(even) {
+    background: #f8fbff;
+}
+
+tr:hover {
+    background: #e3f2fd;
+}
+
+.amount {
+    font-weight: bold;
+}
+
+.amount.credit {
+    color: #28a745;
+}
+
+.amount.debit {
+    color: #dc3545;
+}
+
+/* Responsive for Single Account Page */
+@media (max-width: 768px) {
+    .account-info-card,
+    .transactions-section {
+        padding: 20px;
+    }
+    
+    .account-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+    
+    .action-buttons {
+        justify-content: center;
+    }
+    
+    th, td {
+        padding: 12px 8px;
+        font-size: 0.9rem;
+    }
+}

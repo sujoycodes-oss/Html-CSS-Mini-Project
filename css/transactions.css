@@ -1,0 +1,156 @@
+.transactions-container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.page-title {
+    font-size: 2.2rem;
+    color: #001f3f;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.filters-bar {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    margin-bottom: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    align-items: center;
+}
+
+.filters-bar select,
+.filters-bar input {
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.3s;
+    flex: 1;
+    min-width: 150px;
+}
+
+.filters-bar select:focus,
+.filters-bar input:focus {
+    border-color: #00d4ff;
+}
+
+.transactions-table-container {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.transactions-table {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 800px;
+}
+
+th {
+    background: #001f3f;
+    color: white;
+    padding: 18px;
+    text-align: left;
+    font-weight: 600;
+    position: sticky;
+    top: 0;
+}
+
+td {
+    padding: 18px;
+    border-bottom: 1px solid #eee;
+}
+
+tr:nth-child(even) {
+    background: #f8fbff;
+}
+
+tr:hover {
+    background: #e3f2fd;
+}
+
+.amount {
+    font-weight: bold;
+}
+
+.amount.credit {
+    color: #28a745;
+}
+
+.amount.debit {
+    color: #dc3545;
+}
+
+.transaction-summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #f8fbff;
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 30px;
+}
+
+.summary-item {
+    text-align: center;
+    flex: 1;
+}
+
+.summary-item h3 {
+    color: #666;
+    font-size: 1rem;
+    margin-bottom: 5px;
+}
+
+.summary-item p {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #001f3f;
+}
+
+.total-credit {
+    color: #28a745;
+}
+
+.total-debit {
+    color: #dc3545;
+}
+
+/* Responsive for Transactions Page */
+@media (max-width: 768px) {
+    .filters-bar {
+        flex-direction: column;
+    }
+    
+    .filters-bar select,
+    .filters-bar input {
+        width: 100%;
+    }
+    
+    .transaction-summary {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+    
+    .summary-item {
+        width: 100%;
+        padding: 10px 0;
+        border-bottom: 1px solid #ddd;
+    }
+    
+    .summary-item:last-child {
+        border-bottom: none;
+    }
+}

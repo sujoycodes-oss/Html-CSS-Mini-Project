@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BankPro - Account Details</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/single-account.css">
+</head>
+<body>
+    <!-- HEADER -->
+    <header>
+        <div class="navbar">
+            <div class="logo">BankPro</div>
+            <nav class="nav-links">
+                <a href="accounts.html">Accounts</a>
+                <a href="transactions.html">Transactions</a>
+            </nav>
+            <div class="nav-icons">
+                <i class="fas fa-search" title="Search"></i>
+                <i class="fas fa-user-circle" title="Profile"></i>
+            </div>
+        </div>
+        <div class="banner">
+            <h1>BankPro</h1>
+            <p>Account Details</p>
+        </div>
+    </header>
+
+    <!-- ACCOUNT DETAILS -->
+    <main class="account-details-container">
+        <div class="account-info-card">
+            <div class="account-header">
+                <h2>Account Holder: Rahul Sharma</h2>
+                <div class="status active">Active</div>
+            </div>
+            
+            <div class="account-info-grid">
+                <div class="info-item">
+                    <h3>Account Number</h3>
+                    <p>458912347890</p>
+                </div>
+                <div class="info-item">
+                    <h3>Account Type</h3>
+                    <p>Savings Account</p>
+                </div>
+                <div class="info-item">
+                    <h3>Current Balance</h3>
+                    <p>₹1,25,430</p>
+                </div>
+                <div class="info-item">
+                    <h3>Available Balance</h3>
+                    <p>₹1,20,430</p>
+                </div>
+                <div class="info-item">
+                    <h3>Created On</h3>
+                    <p>12 March 2021</p>
+                </div>
+                <div class="info-item">
+                    <h3>Last Updated</h3>
+                    <p>15 January 2025</p>
+                </div>
+            </div>
+
+            <div class="action-buttons">
+                <button class="deposit"><i class="fas fa-plus-circle"></i> Deposit</button>
+                <button class="withdraw"><i class="fas fa-minus-circle"></i> Withdraw</button>
+                <button class="transfer"><i class="fas fa-exchange-alt"></i> Transfer</button>
+                <button class="download"><i class="fas fa-download"></i> Download Statement</button>
+            </div>
+        </div>
+
+        <!-- TRANSACTIONS -->
+        <section class="transactions-section">
+            <h2>Recent Transactions</h2>
+            <div class="transactions-table">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Txn ID</th>
+                            <th>Type</th>
+                            <th>Description</th>
+                            <th>Amount</th>
+                            <th>Date</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>TXN001</td>
+                            <td>DEPOSIT</td>
+                            <td>Salary Credit</td>
+                            <td class="amount credit">+₹1,000</td>
+                            <td>2025-01-01</td>
+                            <td><span class="badge success">SUCCESS</span></td>
+                        </tr>
+                        <tr>
+                            <td>TXN002</td>
+                            <td>WITHDRAW</td>
+                            <td>ATM Withdrawal</td>
+                            <td class="amount debit">-₹500</td>
+                            <td>2025-01-03</td>
+                            <td><span class="badge success">SUCCESS</span></td>
+                        </tr>
+                        <tr>
+                            <td>TXN003</td>
+                            <td>TRANSFER</td>
+                            <td>To Priya Mehta</td>
+                            <td class="amount debit">-₹200</td>
+                            <td>2025-01-05</td>
+                            <td><span class="badge success">SUCCESS</span></td>
+                        </tr>
+                        <tr>
+                            <td>TXN004</td>
+                            <td>TRANSFER</td>
+                            <td>From Amit Patel</td>
+                            <td class="amount credit">+₹1,500</td>
+                            <td>2025-01-07</td>
+                            <td><span class="badge success">SUCCESS</span></td>
+                        </tr>
+                        <tr>
+                            <td>TXN005</td>
+                            <td>BILL PAYMENT</td>
+                            <td>Electricity Bill</td>
+                            <td class="amount debit">-₹750</td>
+                            <td>2025-01-09</td>
+                            <td><span class="badge success">SUCCESS</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <!-- Partner Banks -->
+    <section class="partner-banks">
+        <div class="partner-slider">
+            <img src="images/hdfc.png" alt="HDFC Bank">
+            <img src="images/icici.jpeg" alt="ICICI Bank">
+            <img src="images/sbi.png" alt="State Bank of India">
+            <img src="images/axis.png" alt="Axis Bank">
+            <img src="images/kotak.png" alt="Kotak Bank">
+            <img src="images/yes.png" alt="Yes Bank">
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+        <h2>NEWSLETTER</h2>
+        <p>Stay updated with the latest banking offers and financial tips</p>
+        <div class="newsletter-form">
+            <input type="email" placeholder="Enter your email">
+            <button>Subscribe</button>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section class="services">
+        <div class="services-container">
+            <div class="service-item">
+                <i class="fas fa-shield-alt"></i>
+                <h3>Secure Banking</h3>
+                <p>Bank-level encryption and multi-factor authentication</p>
+            </div>
+            <div class="service-item">
+                <i class="fas fa-headset"></i>
+                <h3>24x7 Support</h3>
+                <p>Round-the-clock customer assistance whenever you need</p>
+            </div>
+            <div class="service-item">
+                <i class="fas fa-bolt"></i>
+                <h3>Fast Transactions</h3>
+                <p>Instant transfers and real-time payment processing</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div>
+                <div class="bank-name">BANKPRO</div>
+            </div>
+            <div class="social-icons">
+                <i class="fab fa-facebook" title="Facebook"></i>
+                <i class="fab fa-twitter" title="Twitter"></i>
+                <i class="fab fa-youtube" title="YouTube"></i>
+                <i class="fab fa-linkedin" title="LinkedIn"></i>
+                <i class="fab fa-instagram" title="Instagram"></i>
+            </div>
+            <div class="contact-info">
+                <p>123 Finance Street, Mumbai, India</p>
+                <p>+91 98765 43210</p>
+                <p>support@bankpro.in</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

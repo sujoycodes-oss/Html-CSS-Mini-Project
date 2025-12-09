@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BankPro - Transaction History</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/transactions.css">
+</head>
+<body>
+    <!-- HEADER -->
+    <header>
+        <div class="navbar">
+            <div class="logo">BankPro</div>
+            <nav class="nav-links">
+                <a href="accounts.html">Accounts</a>
+                <a href="transactions.html" class="active">Transactions</a>
+            </nav>
+            <div class="nav-icons">
+                <i class="fas fa-search" title="Search"></i>
+                <i class="fas fa-user-circle" title="Profile"></i>
+            </div>
+        </div>
+        <div class="banner">
+            <h1>BankPro</h1>
+            <p>All Transactions</p>
+        </div>
+    </header>
+
+    <!-- TRANSACTIONS CONTENT -->
+    <main class="transactions-container">
+        <h2 class="page-title">Transaction History</h2>
+
+        <!-- Filters -->
+        <div class="filters-bar">
+            <select>
+                <option>All Account Types</option>
+                <option>Savings Account</option>
+                <option>Current Account</option>
+                <option>Fixed Deposit</option>
+            </select>
+            <input type="date" placeholder="From Date">
+            <input type="date" placeholder="To Date">
+            <select>
+                <option>All Status</option>
+                <option>Success</option>
+                <option>Failed</option>
+                <option>Pending</option>
+            </select>
+            <input type="text" placeholder="Search by Txn ID or Description">
+        </div>
+
+        <!-- Transactions Table -->
+        <div class="transactions-table-container">
+            <div class="transactions-table">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Date</th>
+                            <th>Txn ID</th>
+                            <th>Description</th>
+                            <th>Type</th>
+                            <th>Amount</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>2025-01-01</td>
+                            <td>TXN001</td>
+                            <td>Salary Credit</td>
+                            <td>Credit</td>
+                            <td class="amount credit">+₹45,000</td>
+                            <td><span class="badge success">SUCCESS</span></td>
+                        </tr>
+                        <tr>
+                            <td>2025-01-03</td>
+                            <td>TXN002</td>
+                            <td>ATM Withdrawal</td>
+                            <td>Debit</td>
+                            <td class="amount debit">-₹5,000</td>
+                            <td><span class="badge success">SUCCESS</span></td>
+                        </tr>
+                        <tr>
+                            <td>2025-01-05</td>
+                            <td>TXN003</td>
+                            <td>Transfer to Priya Mehta</td>
+                            <td>Debit</td>
+                            <td class="amount debit">-₹8,500</td>
+                            <td><span class="badge success">SUCCESS</span></td>
+                        </tr>
+                        <tr>
+                            <td>2025-01-07</td>
+                            <td>TXN004</td>
+                            <td>Electricity Bill Payment</td>
+                            <td>Debit</td>
+                            <td class="amount debit">-₹1,200</td>
+                            <td><span class="badge success">SUCCESS</span></td>
+                        </tr>
+                        <tr>
+                            <td>2025-01-10</td>
+                            <td>TXN005</td>
+                            <td>Interest Credit</td>
+                            <td>Credit</td>
+                            <td class="amount credit">+₹890</td>
+                            <td><span class="badge success">SUCCESS</span></td>
+                        </tr>
+                        <tr>
+                            <td>2025-01-12</td>
+                            <td>TXN006</td>
+                            <td>Online Shopping</td>
+                            <td>Debit</td>
+                            <td class="amount debit">-₹3,299</td>
+                            <td><span class="badge failed">FAILED</span></td>
+                        </tr>
+                        <tr>
+                            <td>2025-01-15</td>
+                            <td>TXN007</td>
+                            <td>Fund Transfer</td>
+                            <td>Debit</td>
+                            <td class="amount debit">-₹15,000</td>
+                            <td><span class="badge pending">PENDING</span></td>
+                        </tr>
+                        <tr>
+                            <td>2025-01-18</td>
+                            <td>TXN008</td>
+                            <td>Mobile Recharge</td>
+                            <td>Debit</td>
+                            <td class="amount debit">-₹599</td>
+                            <td><span class="badge success">SUCCESS</span></td>
+                        </tr>
+                        <tr>
+                            <td>2025-01-20</td>
+                            <td>TXN009</td>
+                            <td>Dividend Credit</td>
+                            <td>Credit</td>
+                            <td class="amount credit">+₹2,500</td>
+                            <td><span class="badge success">SUCCESS</span></td>
+                        </tr>
+                        <tr>
+                            <td>2025-01-22</td>
+                            <td>TXN010</td>
+                            <td>Loan EMI Payment</td>
+                            <td>Debit</td>
+                            <td class="amount debit">-₹12,350</td>
+                            <td><span class="badge success">SUCCESS</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- Summary -->
+        <div class="transaction-summary">
+            <div class="summary-item">
+                <h3>Total Transactions</h3>
+                <p>10</p>
+            </div>
+            <div class="summary-item">
+                <h3>Total Credit</h3>
+                <p class="total-credit">+₹48,390</p>
+            </div>
+            <div class="summary-item">
+                <h3>Total Debit</h3>
+                <p class="total-debit">-₹45,948</p>
+            </div>
+            <div class="summary-item">
+                <h3>Net Balance</h3>
+                <p>+₹2,442</p>
+            </div>
+        </div>
+    </main>
+
+    <!-- Partner Banks -->
+    <section class="partner-banks">
+        <div class="partner-slider">
+            <img src="images/hdfc.png" alt="HDFC Bank">
+            <img src="images/icici.jpeg" alt="ICICI Bank">
+            <img src="images/sbi.png" alt="State Bank of India">
+            <img src="images/axis.png" alt="Axis Bank">
+            <img src="images/kotak.png" alt="Kotak Bank">
+            <img src="images/yes.png" alt="Yes Bank">
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+        <h2>NEWSLETTER</h2>
+        <p>Stay updated with the latest banking offers and financial tips</p>
+        <div class="newsletter-form">
+            <input type="email" placeholder="Enter your email">
+            <button>Subscribe</button>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section class="services">
+        <div class="services-container">
+            <div class="service-item">
+                <i class="fas fa-shield-alt"></i>
+                <h3>Secure Banking</h3>
+                <p>Bank-level encryption and multi-factor authentication</p>
+            </div>
+            <div class="service-item">
+                <i class="fas fa-headset"></i>
+                <h3>24x7 Support</h3>
+                <p>Round-the-clock customer assistance</p>
+            </div>
+            <div class="service-item">
+                <i class="fas fa-bolt"></i>
+                <h3>Fast Transactions</h3>
+                <p>Instant transfers and real-time processing</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div>
+                <div class="bank-name">BANKPRO</div>
+            </div>
+            <div class="social-icons">
+                <i class="fab fa-facebook" title="Facebook"></i>
+                <i class="fab fa-twitter" title="Twitter"></i>
+                <i class="fab fa-youtube" title="YouTube"></i>
+                <i class="fab fa-linkedin" title="LinkedIn"></i>
+                <i class="fab fa-instagram" title="Instagram"></i>
+            </div>
+            <div class="contact-info">
+                <p>123 Finance Street, Mumbai, India</p>
+                <p>+91 98765 43210</p>
+                <p>support@bankpro.in</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
